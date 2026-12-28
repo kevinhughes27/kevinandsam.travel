@@ -6197,10 +6197,10 @@ gatsby-source-filesystem@^5.16.0:
     valid-url "^1.0.9"
     xstate "^4.38.0"
 
-gatsby-transformer-json@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-transformer-json/-/gatsby-transformer-json-5.16.0.tgz#e2fed6ce01312bcde195a6c671a17fa199a332e2"
-  integrity sha512-CccjD7w7rNtChl2WhulMKEKrMawhP+yk2M3Pl9wP5m/o9hD1uey91L1U8mzryzxyV2A+Tp2H3/AgxuXp9NE7GQ==
+gatsby-transformer-json@^5.16.1:
+  version "5.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-transformer-json/-/gatsby-transformer-json-5.16.1.tgz#09dc3a6baedc5e8e64319ac5d4a89c3dcc46dabc"
+  integrity sha512-/Ck5F98BLX7jQLwLs1JRojVd+N2EFtlB4l3gqZq3SqiIPwQab4vfbY2TB7PQLT3W4mDJ2dETveCkZDr5MAGQEQ==
   dependencies:
     "@babel/runtime" "^7.20.13"
     bluebird "^3.7.2"
