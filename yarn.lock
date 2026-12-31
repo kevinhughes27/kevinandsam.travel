@@ -6012,14 +6012,14 @@ gatsby-plugin-image@^3.16.0:
     objectFitPolyfill "^2.3.5"
     prop-types "^15.8.1"
 
-gatsby-plugin-manifest@^5.16.0:
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.16.0.tgz#5462f503d3eb5121c4d8ac751bc706829b51a840"
-  integrity sha512-2lGnuA0Vg09yOKJIF2edTkXmtUhXNupWFDV2OIk2j2dP52P0Ezg4pLYYtM4UdtGpgqirMvwHRhgVxH/LElKHUg==
+gatsby-plugin-manifest@^5.17.0:
+  version "5.17.0"
+  resolved "https://registry.yarnpkg.com/gatsby-plugin-manifest/-/gatsby-plugin-manifest-5.17.0.tgz#b3e2f2fc5acbf7301e637c6c2507d5b4434b335a"
+  integrity sha512-Yyzq3ZFibXqcXs/zIRPwgO18pwMc83PnZN5h9vx2EDSp8kXi5R0ggWH9bNRU6Fv4+F8m8M4tTs4M46hUwzOzMg==
   dependencies:
     "@babel/runtime" "^7.20.13"
-    gatsby-core-utils "^4.16.0"
-    gatsby-plugin-utils "^4.16.0"
+    gatsby-core-utils "^4.16.1"
+    gatsby-plugin-utils "^4.16.1"
     semver "^7.5.3"
     sharp "^0.32.6"
 
