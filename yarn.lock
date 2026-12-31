@@ -6145,10 +6145,10 @@ gatsby-react-router-scroll@^6.16.0:
     "@babel/runtime" "^7.20.13"
     prop-types "^15.8.1"
 
-gatsby-remark-copy-linked-files@^6.16.0:
-  version "6.16.0"
-  resolved "https://registry.yarnpkg.com/gatsby-remark-copy-linked-files/-/gatsby-remark-copy-linked-files-6.16.0.tgz#2d047f439a54c06c575a36bba7ed7fabec2758b9"
-  integrity sha512-jtQDjBLDMwoEcugT9TZp6Hpx08xLkrA3a6WfgOhErZUZBRkxuHS9pArmsE51Cq2F7EsOuAZbcC6c7AZ9btTqNg==
+gatsby-remark-copy-linked-files@^6.16.1:
+  version "6.16.1"
+  resolved "https://registry.yarnpkg.com/gatsby-remark-copy-linked-files/-/gatsby-remark-copy-linked-files-6.16.1.tgz#186797915fd3d499d5f919f3ea806d182e65780a"
+  integrity sha512-NcdHB2xAqSv0iiyksCyAH1Or8nvFxdjP1/QVmPfqk2mtoWZLQWDfjG4oXKN+Ya3aNfRfI4Mjg1OFEzMz4pf3dw==
   dependencies:
     "@babel/runtime" "^7.20.13"
     cheerio "1.0.0-rc.12"
